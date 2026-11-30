@@ -1,0 +1,6 @@
+# The dataset is not redistributed in this repo
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store

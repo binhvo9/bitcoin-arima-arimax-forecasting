@@ -1,0 +1,6 @@
+numpy<2
+pandas
+matplotlib
+statsmodels
+pmdarima>=2.0
+jupyter
